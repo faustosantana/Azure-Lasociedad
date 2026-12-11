@@ -1,0 +1,33 @@
+{
+  "extendedLocation": null,
+  "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourcegroups/máquinas_virtuales/providers/microsoft.devtestlab/schedules/shutdown-computevm-terminalservice",
+  "identity": null,
+  "kind": null,
+  "location": "eastus2",
+  "managedBy": null,
+  "name": "shutdown-computevm-TerminalService",
+  "plan": null,
+  "properties": {
+    "createdDate": "2023-08-05T16:26:02.5871763+00:00",
+    "dailyRecurrence": {
+      "time": "2000"
+    },
+    "notificationSettings": {
+      "emailRecipient": "it@justech.do",
+      "hasWebhook": false,
+      "notificationLocale": "en",
+      "status": "Enabled",
+      "timeInMinutes": 30
+    },
+    "provisioningState": "Succeeded",
+    "status": "Enabled",
+    "targetResourceId": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+    "taskType": "ComputeVmShutdownTask",
+    "timeZoneId": "SA Western Standard Time",
+    "uniqueIdentifier": "bc9364d3-3f9b-4e28-958e-bbf967db0317"
+  },
+  "resourceGroup": "máquinas_virtuales",
+  "sku": null,
+  "tags": null,
+  "type": "microsoft.devtestlab/schedules"
+}

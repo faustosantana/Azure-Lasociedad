@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "NOW=2026-12-11T12:55:18.9986420-04:00\nTZ=SA Western Standard Time\nUTCNOW=2026-12-11T16:55:19.0126443Z\nFWPROFILE=Domain;Enabled=True;In=NotConfigured;Out=NotConfigured\nFWPROFILE=Private;Enabled=True;In=NotConfigured;Out=NotConfigured\nFWPROFILE=Public;Enabled=True;In=NotConfigured;Out=NotConfigured\nNETPROFILE=Ethernet;Network;Private;v4=Internet;v6=NoTraffic\nDNS=Ethernet;2;168.63.129.16\nDNS=Ethernet;23;::1\nDNS=Loopback Pseudo-Interface 1;23;fec0:0:0:ffff::1,fec0:0:0:ffff::2,fec0:0:0:ffff::3\nRULE=tcp all;Name={1C488808-5BD6-400F-A2E1-E94BB881777E};Enabled=True;Dir=Inbound;Action=Allow;Profile=Any;Proto=TCP;LPort=0-65535;RPort=Any;LAddr=Any;RAddr=Any\nRULE=deny tcp 445;Name={EC818450-2153-4B25-A35C-B12418DAA9FB};Enabled=True;Dir=Inbound;Action=Block;Profile=Any;Proto=TCP;LPort=445;RPort=Any;LAddr=Any;RAddr=Any\nRULE=deny tcp 139;Name={3BEF9217-41A1-4AE6-B6B2-2668153D7F72};Enabled=True;Dir=Inbound;Action=Block;Profile=Any;Proto=TCP;LPort=139;RPort=Any;LAddr=Any;RAddr=Any\nRULE=tcpall;Name={C5562417-3A23-4739-A212-7D8905F4BF62};Enabled=True;Dir=Outbound;Action=Allow;Profile=Any;Proto=TCP;LPort=0-65535;RPort=Any;LAddr=Any;RAddr=Any\nAUDIT_PROCESS=System audit policy Category/Subcategory Setting Detailed Tracking Process Creation Success \nDONE=rc1"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

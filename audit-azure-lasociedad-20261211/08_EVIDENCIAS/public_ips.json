@@ -1,0 +1,71 @@
+[
+  {
+    "etag": "W/\"8a7fc09b-4358-433a-9757-319ed9cd588a\"",
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/publicIPAddresses/1.1.1.1",
+    "idleTimeoutInMinutes": 4,
+    "ipAddress": "20.246.24.55",
+    "ipConfiguration": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworkGateways/LA-SOCIEDAD-VPN/ipConfigurations/default",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "ipTags": [],
+    "location": "eastus2",
+    "name": "1.1.1.1",
+    "provisioningState": "Succeeded",
+    "publicIPAddressVersion": "IPv4",
+    "publicIPAllocationMethod": "Dynamic",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "902fbaf9-4a18-4c97-87c7-028f718e144f",
+    "sku": {
+      "name": "Basic",
+      "tier": "Regional"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "etag": "W/\"6ec9b531-4d3a-476c-b29c-dd40dc957d8e\"",
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/publicIPAddresses/SQLServer-ip",
+    "idleTimeoutInMinutes": 4,
+    "ipAddress": "20.114.172.85",
+    "ipConfiguration": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911/ipConfigurations/ipconfig1",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "ipTags": [],
+    "location": "eastus2",
+    "name": "SQLServer-ip",
+    "provisioningState": "Succeeded",
+    "publicIPAddressVersion": "IPv4",
+    "publicIPAllocationMethod": "Static",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "98b8d1b7-3781-4737-9623-c0c0ba4bb201",
+    "sku": {
+      "name": "Standard",
+      "tier": "Regional"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "etag": "W/\"7c893e9a-2751-49d8-87da-5a00a73dedfa\"",
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/publicIPAddresses/TerminalService-ip",
+    "idleTimeoutInMinutes": 4,
+    "ipAddress": "20.1.174.18",
+    "ipConfiguration": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292/ipConfigurations/ipconfig1",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "ipTags": [],
+    "location": "eastus2",
+    "name": "TerminalService-ip",
+    "provisioningState": "Succeeded",
+    "publicIPAddressVersion": "IPv4",
+    "publicIPAllocationMethod": "Static",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "4d3dcbd9-ec46-42f1-9db3-388ad2850754",
+    "sku": {
+      "name": "Standard",
+      "tier": "Regional"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  }
+]

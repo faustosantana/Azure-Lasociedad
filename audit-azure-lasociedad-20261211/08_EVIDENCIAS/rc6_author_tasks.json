@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "AUTHOR=LASOCIEDAD\\TerminalService$\nDATE=2026-12-10T19:10:45\nOTHERTASK=oka;State=Ready;Exec=c:\\windows\\inf\\aspnet\\lsma22.exe\nOTHERTASK=ok;State=Running;Exec=rundll32.exe\nOTHERTASK=Mysa1;State=Ready;Exec=rundll32.exe\nOTHERTASK=Mysa2;State=Ready;Exec=cmd\nWIN_N=48\nHIT=19:10:45;New=C:\\Windows\\SysWOW64\\schtasks.exe;Parent=C:\\Windows\\SysWOW64\\cmd.exe;User=TerminalService$\nDONE=rc6"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

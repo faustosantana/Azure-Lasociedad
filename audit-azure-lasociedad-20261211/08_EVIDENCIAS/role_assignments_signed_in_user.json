@@ -1,0 +1,32 @@
+[
+  {
+    "createdBy": "bbbc9b6d-9aa0-477d-97e2-86b2066253cc",
+    "createdOn": "2023-01-24T15:39:58.087138+00:00",
+    "id": "/providers/Microsoft.Authorization/roleAssignments/c432f35f-5705-4e8f-85a9-a89a9869a393",
+    "name": "c432f35f-5705-4e8f-85a9-a89a9869a393",
+    "principalId": "bbbc9b6d-9aa0-477d-97e2-86b2066253cc",
+    "principalName": "admin@capitaldbgrd.onmicrosoft.com",
+    "principalType": "User",
+    "roleDefinitionId": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/providers/Microsoft.Authorization/roleDefinitions/18d7d88d-d35e-4fb5-a5c3-7773c20a72d9",
+    "roleDefinitionName": "User Access Administrator",
+    "scope": "/",
+    "type": "Microsoft.Authorization/roleAssignments",
+    "updatedBy": "bbbc9b6d-9aa0-477d-97e2-86b2066253cc",
+    "updatedOn": "2023-01-24T15:39:58.087138+00:00"
+  },
+  {
+    "createdBy": "",
+    "createdOn": "2023-03-14T18:54:59.003827+00:00",
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/providers/Microsoft.Authorization/roleAssignments/f2b09d0b-7155-48a5-aed4-6b1d6fd799d1",
+    "name": "f2b09d0b-7155-48a5-aed4-6b1d6fd799d1",
+    "principalId": "bbbc9b6d-9aa0-477d-97e2-86b2066253cc",
+    "principalName": "admin@capitaldbgrd.onmicrosoft.com",
+    "principalType": "User",
+    "roleDefinitionId": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/providers/Microsoft.Authorization/roleDefinitions/8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+    "roleDefinitionName": "Owner",
+    "scope": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412",
+    "type": "Microsoft.Authorization/roleAssignments",
+    "updatedBy": "",
+    "updatedOn": "2023-03-14T18:54:59.003827+00:00"
+  }
+]

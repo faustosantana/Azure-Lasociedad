@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "HOST=SQLSERVER\nCONHOZ=False\nRULES=\nNET=Ethernet;Public\nDNS=10.0.0.12,8.8.8.8\nFW=Domain;False\nFW=Private;False\nFW=Public;False\nDONE=sql"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

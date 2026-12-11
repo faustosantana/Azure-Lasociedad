@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "MISSING=C:\\Windows\\System\\upsupx3.exe\nFILE=C:\\Windows\\inf\\aspnet\\lsma22.exe;Len=1709568;Created=2026-12-10T19:15:16.3415400-04:00;SHA256=BA1E190E87D89FF7943CCA039F357CA8E7C37255D51ACCF49393E2F9119DEC04;Sig=NotSigned\nMISSING=C:\\Windows\\debug\\ok.dat\nFILE=C:\\Windows\\debug\\item.dat;Len=4122624;Created=2026-12-10T19:15:16.7790520-04:00;SHA256=1E8441F0D32D3854E0B3801063F6015A9F09637D77B714F8E58FB8C198693A51;Sig=NotSigned\nFILE=C:\\Windows\\Temp\\conhoz.exe;Len=52583424;Created=2026-12-10T19:10:44.4792169-04:00;SHA256=18EEDB842FDB55E367F3867AC494DA20D1ECB938ADE2CDE31A21A9FAB94692A5;Sig=NotSigned\nDONE=rc8"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}
