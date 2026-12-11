@@ -1,0 +1,27 @@
+[
+  {
+    "autoUpgradeMinorVersion": true,
+    "enableAutomaticUpgrade": true,
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer/extensions/SqlIaasExtension",
+    "location": "eastus2",
+    "name": "SqlIaasExtension",
+    "provisioningState": "Succeeded",
+    "publisher": "Microsoft.SqlServer.Management",
+    "resourceGroup": "Máquinas_Virtuales",
+    "settings": {
+      "DeploymentTokenSettings": {
+        "DeploymentToken": 875075044
+      },
+      "RegistrationSettings": {
+        "ProvisionExtensionWithNoSQLServer": true,
+        "RegistrationSource": "AutomatedRegistration"
+      },
+      "SqlManagement": {
+        "IsEnabled": false
+      }
+    },
+    "type": "Microsoft.Compute/virtualMachines/extensions",
+    "typeHandlerVersion": "2.0",
+    "typePropertiesType": "SqlIaaSAgent"
+  }
+]

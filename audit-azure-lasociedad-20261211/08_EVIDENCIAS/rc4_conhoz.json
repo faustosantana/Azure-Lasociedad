@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "EXISTS=True\nFILE=Len=52583424;Created=2026-12-10T19:10:44.4792169-04:00;Modified=2026-12-10T19:10:45.7761795-04:00;Accessed=2026-12-10T19:10:45.7761795-04:00\nOWNER=NT AUTHORITY\\SYSTEM\nSHA256=18EEDB842FDB55E367F3867AC494DA20D1ECB938ADE2CDE31A21A9FAB94692A5\nSIG=Status=NotSigned;Signer=\nVER=File=1.0.0.4;Product=SoftEdit;Company=Microsoft;Desc=Microsoft SoftEdit;Orig=Appefs.exe\nTEMPMATCH=C:\\Windows\\Temp\\conhoz.exe;Len=52583424;Created=2026-12-10T19:10:44.4792169-04:00;Modified=2026-12-10T19:10:45.7761795-04:00\nCONHOZ_N=15\nCONHOZ=12:09:22;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x4e48\nCONHOZ=11:45:22;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x5fc4\nCONHOZ=11:44:02;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x2ea4\nCONHOZ=11:06:50;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x36b0\nCONHOZ=10:38:33;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x12ac\nCONHOZ=10:06:23;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x1618\nCONHOZ=10:06:12;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x2438\nCONHOZ=10:06:12;Parent=C:\\Windows\\Temp\\conhoz.exe;User=TerminalService$;Pid=0x2430\nTASK=\\MyTaska;State=Running;C:\\windows\\temp\\conhoz.exe\nLIVE=Pid=5572;PPid=2256;Cmd=\"C:\\windows\\temp\\conhoz.exe\"\nLIVE=Pid=9264;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=9272;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=5656;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=4780;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=14000;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=11940;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=24516;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nLIVE=Pid=20040;PPid=5572;Cmd=\"C:\\windows\\temp\\conhoz.exe\" -u\nDONE=rc4"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "diagnosticsProfile": {
+      "bootDiagnostics": {
+        "enabled": true
+      }
+    },
+    "etag": "\"3774\"",
+    "fqdns": "",
+    "hardwareProfile": {
+      "vmSize": "Standard_B8ms"
+    },
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLServer",
+    "location": "eastus2",
+    "macAddresses": "60-45-BD-B4-DD-0D",
+    "name": "SQLServer",
+    "networkProfile": {
+      "networkInterfaces": [
+        {
+          "deleteOption": "Detach",
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+          "resourceGroup": "Máquinas_Virtuales"
+        }
+      ]
+    },
+    "osProfile": {
+      "adminUsername": "Administrador",
+      "allowExtensionOperations": true,
+      "computerName": "SQLServer",
+      "requireGuestProvisionSignal": true,
+      "secrets": [],
+      "windowsConfiguration": {
+        "enableAutomaticUpdates": true,
+        "enableVMAgentPlatformUpdates": true,
+        "patchSettings": {
+          "assessmentMode": "ImageDefault",
+          "enableHotpatching": false,
+          "patchMode": "AutomaticByOS"
+        },
+        "provisionVMAgent": true
+      }
+    },
+    "powerState": "VM running",
+    "privateIps": "10.0.0.5",
+    "provisioningState": "Succeeded",
+    "publicIps": "20.114.172.85",
+    "resourceGroup": "MÁQUINAS_VIRTUALES",
+    "resources": [
+      {
+        "autoUpgradeMinorVersion": true,
+        "enableAutomaticUpgrade": true,
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLServer/extensions/SqlIaasExtension",
+        "location": "eastus2",
+        "name": "SqlIaasExtension",
+        "provisioningState": "Succeeded",
+        "publisher": "Microsoft.SqlServer.Management",
+        "resourceGroup": "MÁQUINAS_VIRTUALES",
+        "settings": {
+          "DeploymentTokenSettings": {
+            "DeploymentToken": 875075044
+          },
+          "RegistrationSettings": {
+            "ProvisionExtensionWithNoSQLServer": true,
+            "RegistrationSource": "AutomatedRegistration"
+          },
+          "SqlManagement": {
+            "IsEnabled": false
+          }
+        },
+        "typeHandlerVersion": "2.0",
+        "typePropertiesType": "SqlIaaSAgent"
+      }
+    ],
+    "securityProfile": {
+      "securityType": "Standard"
+    },
+    "storageProfile": {
+      "dataDisks": [],
+      "diskControllerType": "SCSI",
+      "imageReference": {
+        "exactVersion": "20348.1547.230207",
+        "offer": "WindowsServer",
+        "publisher": "MicrosoftWindowsServer",
+        "sku": "2022-datacenter-azure-edition",
+        "version": "latest"
+      },
+      "osDisk": {
+        "caching": "ReadWrite",
+        "createOption": "FromImage",
+        "deleteOption": "Delete",
+        "diskSizeGB": 256,
+        "managedDisk": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+          "resourceGroup": "MÁQUINAS_VIRTUALES",
+          "storageAccountType": "StandardSSD_LRS"
+        },
+        "name": "SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+        "osType": "Windows"
+      }
+    },
+    "timeCreated": "2023-03-09T18:05:13.3552424+00:00",
+    "type": "Microsoft.Compute/virtualMachines",
+    "vmId": "e8ef3205-0851-4343-bac9-316af2a8f776"
+  },
+  {
+    "diagnosticsProfile": {
+      "bootDiagnostics": {
+        "enabled": true
+      }
+    },
+    "etag": "\"3790\"",
+    "fqdns": "",
+    "hardwareProfile": {
+      "vmSize": "Standard_B8ms"
+    },
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TerminalService",
+    "location": "eastus2",
+    "macAddresses": "60-45-BD-78-7F-5E",
+    "name": "TerminalService",
+    "networkProfile": {
+      "networkInterfaces": [
+        {
+          "deleteOption": "Detach",
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+          "resourceGroup": "Máquinas_Virtuales"
+        }
+      ]
+    },
+    "osProfile": {
+      "adminUsername": "Administrador",
+      "allowExtensionOperations": true,
+      "computerName": "TerminalService",
+      "requireGuestProvisionSignal": true,
+      "secrets": [],
+      "windowsConfiguration": {
+        "enableAutomaticUpdates": true,
+        "enableVMAgentPlatformUpdates": false,
+        "patchSettings": {
+          "assessmentMode": "ImageDefault",
+          "enableHotpatching": false,
+          "patchMode": "AutomaticByOS"
+        },
+        "provisionVMAgent": true
+      }
+    },
+    "powerState": "VM running",
+    "privateIps": "10.0.0.12",
+    "provisioningState": "Succeeded",
+    "publicIps": "20.1.174.18",
+    "resourceGroup": "MÁQUINAS_VIRTUALES",
+    "securityProfile": {
+      "securityType": "Standard"
+    },
+    "storageProfile": {
+      "dataDisks": [],
+      "diskControllerType": "SCSI",
+      "imageReference": {
+        "exactVersion": "20348.1547.230207",
+        "offer": "WindowsServer",
+        "publisher": "MicrosoftWindowsServer",
+        "sku": "2022-datacenter-azure-edition",
+        "version": "latest"
+      },
+      "osDisk": {
+        "caching": "ReadWrite",
+        "createOption": "FromImage",
+        "deleteOption": "Delete",
+        "diskSizeGB": 512,
+        "managedDisk": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+          "resourceGroup": "MÁQUINAS_VIRTUALES",
+          "storageAccountType": "StandardSSD_LRS"
+        },
+        "name": "TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+        "osType": "Windows"
+      }
+    },
+    "timeCreated": "2023-03-09T18:02:39.1070341+00:00",
+    "type": "Microsoft.Compute/virtualMachines",
+    "vmId": "aba7b365-7417-4a80-92e5-95f719f8a9a3"
+  }
+]

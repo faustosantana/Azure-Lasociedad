@@ -1,0 +1,166 @@
+[
+  {
+    "auxiliaryMode": "None",
+    "auxiliarySku": "None",
+    "disableTcpStateTracking": false,
+    "dnsSettings": {
+      "appliedDnsServers": [],
+      "dnsServers": []
+    },
+    "enableAcceleratedNetworking": false,
+    "enableIPForwarding": false,
+    "etag": "W/\"67f4ef52-362c-4321-8b21-cdca8ccbfc1b\"",
+    "hostedWorkloads": [],
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/qa2012sql2014309",
+    "ipConfigurations": [
+      {
+        "etag": "W/\"67f4ef52-362c-4321-8b21-cdca8ccbfc1b\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/qa2012sql2014309/ipConfigurations/ipconfig1",
+        "name": "ipconfig1",
+        "primary": true,
+        "privateIPAddress": "10.0.0.4",
+        "privateIPAddressVersion": "IPv4",
+        "privateIPAllocationMethod": "Static",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "Máquinas_Virtuales",
+        "subnet": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/QA2012SQL2014-vnet/subnets/default",
+          "resourceGroup": "Máquinas_Virtuales"
+        },
+        "type": "Microsoft.Network/networkInterfaces/ipConfigurations"
+      }
+    ],
+    "location": "eastus2",
+    "macAddress": "00-0D-3A-02-BD-F8",
+    "name": "qa2012sql2014309",
+    "networkSecurityGroup": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkSecurityGroups/QA2012SQL2014-nsg",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "nicType": "Standard",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "4d096c14-8082-4531-8345-a6251e119399",
+    "tapConfigurations": [],
+    "type": "Microsoft.Network/networkInterfaces",
+    "vnetEncryptionSupported": false
+  },
+  {
+    "auxiliaryMode": "None",
+    "auxiliarySku": "None",
+    "disableTcpStateTracking": false,
+    "dnsSettings": {
+      "appliedDnsServers": [
+        "10.0.0.12",
+        "8.8.8.8"
+      ],
+      "dnsServers": [
+        "10.0.0.12",
+        "8.8.8.8"
+      ],
+      "internalDomainNameSuffix": "4gfslqupfxbubi4sfihmg0fcxf.cx.internal.cloudapp.net"
+    },
+    "enableAcceleratedNetworking": false,
+    "enableIPForwarding": false,
+    "etag": "W/\"a70334b2-b0aa-4b39-8c1b-fc98cbeca78a\"",
+    "hostedWorkloads": [],
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+    "ipConfigurations": [
+      {
+        "etag": "W/\"a70334b2-b0aa-4b39-8c1b-fc98cbeca78a\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911/ipConfigurations/ipconfig1",
+        "name": "ipconfig1",
+        "primary": true,
+        "privateIPAddress": "10.0.0.5",
+        "privateIPAddressVersion": "IPv4",
+        "privateIPAllocationMethod": "Dynamic",
+        "provisioningState": "Succeeded",
+        "publicIPAddress": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/publicIPAddresses/SQLServer-ip",
+          "resourceGroup": "Máquinas_Virtuales"
+        },
+        "resourceGroup": "Máquinas_Virtuales",
+        "subnet": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet/subnets/default",
+          "resourceGroup": "Máquinas_Virtuales"
+        },
+        "type": "Microsoft.Network/networkInterfaces/ipConfigurations"
+      }
+    ],
+    "location": "eastus2",
+    "macAddress": "60-45-BD-B4-DD-0D",
+    "name": "sqlserver911",
+    "networkSecurityGroup": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkSecurityGroups/SQLServer-nsg",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "nicType": "Standard",
+    "primary": true,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "3efaa04e-73e3-4f46-b176-65138435577e",
+    "tapConfigurations": [],
+    "type": "Microsoft.Network/networkInterfaces",
+    "virtualMachine": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "vnetEncryptionSupported": false
+  },
+  {
+    "auxiliaryMode": "None",
+    "auxiliarySku": "None",
+    "disableTcpStateTracking": false,
+    "dnsSettings": {
+      "appliedDnsServers": [],
+      "dnsServers": [],
+      "internalDomainNameSuffix": "4gfslqupfxbubi4sfihmg0fcxf.cx.internal.cloudapp.net"
+    },
+    "enableAcceleratedNetworking": false,
+    "enableIPForwarding": false,
+    "etag": "W/\"5b0add3a-754d-45d7-8653-fc1ce91ac0a2\"",
+    "hostedWorkloads": [],
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+    "ipConfigurations": [
+      {
+        "etag": "W/\"5b0add3a-754d-45d7-8653-fc1ce91ac0a2\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292/ipConfigurations/ipconfig1",
+        "name": "ipconfig1",
+        "primary": true,
+        "privateIPAddress": "10.0.0.12",
+        "privateIPAddressVersion": "IPv4",
+        "privateIPAllocationMethod": "Static",
+        "provisioningState": "Succeeded",
+        "publicIPAddress": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/publicIPAddresses/TerminalService-ip",
+          "resourceGroup": "Máquinas_Virtuales"
+        },
+        "resourceGroup": "Máquinas_Virtuales",
+        "subnet": {
+          "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet/subnets/default",
+          "resourceGroup": "Máquinas_Virtuales"
+        },
+        "type": "Microsoft.Network/networkInterfaces/ipConfigurations"
+      }
+    ],
+    "location": "eastus2",
+    "macAddress": "60-45-BD-78-7F-5E",
+    "name": "terminalservice292",
+    "networkSecurityGroup": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkSecurityGroups/TerminalService-nsg",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "nicType": "Standard",
+    "primary": true,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "53680700-28bc-44ff-a7e5-6a8cc2e63bab",
+    "tapConfigurations": [],
+    "type": "Microsoft.Network/networkInterfaces",
+    "virtualMachine": {
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "resourceGroup": "Máquinas_Virtuales"
+    },
+    "vnetEncryptionSupported": false
+  }
+]

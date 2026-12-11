@@ -1,0 +1,869 @@
+{
+  "cost": 996,
+  "interval": "PT5M",
+  "namespace": "Microsoft.Compute/virtualMachines",
+  "resourceregion": "eastus2",
+  "timespan": "2026-12-11T13:00:00Z/2026-12-11T17:10:00Z",
+  "value": [
+    {
+      "displayDescription": "The percentage of allocated compute units that are currently in use by the Virtual Machine(s)",
+      "errorCode": "Success",
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService/providers/Microsoft.Insights/metrics/Percentage CPU",
+      "name": {
+        "localizedValue": "Percentage CPU",
+        "value": "Percentage CPU"
+      },
+      "resourceGroup": "Máquinas_Virtuales",
+      "timeseries": [
+        {
+          "data": [
+            {
+              "timeStamp": "2026-12-11T13:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T13:05:00Z"
+            },
+            {
+              "average": 9.073333333333332,
+              "timeStamp": "2026-12-11T13:10:00Z"
+            },
+            {
+              "average": 58.662,
+              "timeStamp": "2026-12-11T13:15:00Z"
+            },
+            {
+              "average": 77.97999999999999,
+              "timeStamp": "2026-12-11T13:20:00Z"
+            },
+            {
+              "average": 76.26,
+              "timeStamp": "2026-12-11T13:25:00Z"
+            },
+            {
+              "average": 76.53200000000001,
+              "timeStamp": "2026-12-11T13:30:00Z"
+            },
+            {
+              "average": 82.864,
+              "timeStamp": "2026-12-11T13:35:00Z"
+            },
+            {
+              "average": 83.509,
+              "timeStamp": "2026-12-11T13:40:00Z"
+            },
+            {
+              "average": 77.616,
+              "timeStamp": "2026-12-11T13:45:00Z"
+            },
+            {
+              "average": 82.409,
+              "timeStamp": "2026-12-11T13:50:00Z"
+            },
+            {
+              "average": 73.14,
+              "timeStamp": "2026-12-11T13:55:00Z"
+            },
+            {
+              "average": 57.220000000000006,
+              "timeStamp": "2026-12-11T14:00:00Z"
+            },
+            {
+              "average": 38.322,
+              "timeStamp": "2026-12-11T14:05:00Z"
+            },
+            {
+              "average": 16.556,
+              "timeStamp": "2026-12-11T14:10:00Z"
+            },
+            {
+              "average": 16.4,
+              "timeStamp": "2026-12-11T14:15:00Z"
+            },
+            {
+              "average": 16.436,
+              "timeStamp": "2026-12-11T14:20:00Z"
+            },
+            {
+              "average": 16.419999999999998,
+              "timeStamp": "2026-12-11T14:25:00Z"
+            },
+            {
+              "average": 16.423,
+              "timeStamp": "2026-12-11T14:30:00Z"
+            },
+            {
+              "average": 16.448,
+              "timeStamp": "2026-12-11T14:35:00Z"
+            },
+            {
+              "average": 16.647,
+              "timeStamp": "2026-12-11T14:40:00Z"
+            },
+            {
+              "average": 16.391,
+              "timeStamp": "2026-12-11T14:45:00Z"
+            },
+            {
+              "average": 16.34875,
+              "timeStamp": "2026-12-11T14:50:00Z"
+            },
+            {
+              "average": 16.336666666666666,
+              "timeStamp": "2026-12-11T14:55:00Z"
+            },
+            {
+              "average": 16.336000000000002,
+              "timeStamp": "2026-12-11T15:00:00Z"
+            },
+            {
+              "average": 16.437,
+              "timeStamp": "2026-12-11T15:05:00Z"
+            },
+            {
+              "average": 16.39,
+              "timeStamp": "2026-12-11T15:10:00Z"
+            },
+            {
+              "average": 16.41,
+              "timeStamp": "2026-12-11T15:15:00Z"
+            },
+            {
+              "average": 16.5,
+              "timeStamp": "2026-12-11T15:20:00Z"
+            },
+            {
+              "average": 16.394,
+              "timeStamp": "2026-12-11T15:25:00Z"
+            },
+            {
+              "average": 16.399,
+              "timeStamp": "2026-12-11T15:30:00Z"
+            },
+            {
+              "average": 16.537,
+              "timeStamp": "2026-12-11T15:35:00Z"
+            },
+            {
+              "average": 16.333000000000002,
+              "timeStamp": "2026-12-11T15:40:00Z"
+            },
+            {
+              "average": 16.781,
+              "timeStamp": "2026-12-11T15:45:00Z"
+            },
+            {
+              "average": 16.64,
+              "timeStamp": "2026-12-11T15:50:00Z"
+            },
+            {
+              "average": 16.570833333333333,
+              "timeStamp": "2026-12-11T15:55:00Z"
+            },
+            {
+              "average": 16.524444444444445,
+              "timeStamp": "2026-12-11T16:00:00Z"
+            },
+            {
+              "average": 16.413636363636364,
+              "timeStamp": "2026-12-11T16:05:00Z"
+            },
+            {
+              "average": 16.703,
+              "timeStamp": "2026-12-11T16:10:00Z"
+            },
+            {
+              "average": 16.491,
+              "timeStamp": "2026-12-11T16:15:00Z"
+            },
+            {
+              "average": 12.001000000000001,
+              "timeStamp": "2026-12-11T16:20:00Z"
+            },
+            {
+              "average": 4.135,
+              "timeStamp": "2026-12-11T16:25:00Z"
+            },
+            {
+              "average": 3.6770000000000005,
+              "timeStamp": "2026-12-11T16:30:00Z"
+            },
+            {
+              "average": 3.072,
+              "timeStamp": "2026-12-11T16:35:00Z"
+            },
+            {
+              "average": 2.808,
+              "timeStamp": "2026-12-11T16:40:00Z"
+            },
+            {
+              "average": 4.604,
+              "timeStamp": "2026-12-11T16:45:00Z"
+            },
+            {
+              "average": 8.042,
+              "timeStamp": "2026-12-11T16:50:00Z"
+            },
+            {
+              "average": 6.2683333333333335,
+              "timeStamp": "2026-12-11T16:55:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:05:00Z"
+            }
+          ],
+          "metadatavalues": []
+        }
+      ],
+      "type": "Microsoft.Insights/metrics",
+      "unit": "Percent"
+    },
+    {
+      "displayDescription": "Amount of physical memory, in bytes, immediately available for allocation to a process or for system use in the Virtual Machine",
+      "errorCode": "Success",
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService/providers/Microsoft.Insights/metrics/Available Memory Bytes",
+      "name": {
+        "localizedValue": "Available Memory Bytes",
+        "value": "Available Memory Bytes"
+      },
+      "resourceGroup": "Máquinas_Virtuales",
+      "timeseries": [
+        {
+          "data": [
+            {
+              "timeStamp": "2026-12-11T13:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T13:05:00Z"
+            },
+            {
+              "average": 16118185984.0,
+              "timeStamp": "2026-12-11T13:10:00Z"
+            },
+            {
+              "average": 29199800729.6,
+              "timeStamp": "2026-12-11T13:15:00Z"
+            },
+            {
+              "average": 28122598604.8,
+              "timeStamp": "2026-12-11T13:20:00Z"
+            },
+            {
+              "average": 28048149708.8,
+              "timeStamp": "2026-12-11T13:25:00Z"
+            },
+            {
+              "average": 27952100147.2,
+              "timeStamp": "2026-12-11T13:30:00Z"
+            },
+            {
+              "average": 26564493312.0,
+              "timeStamp": "2026-12-11T13:35:00Z"
+            },
+            {
+              "average": 23973505706.666668,
+              "timeStamp": "2026-12-11T13:40:00Z"
+            },
+            {
+              "average": 23856152576.0,
+              "timeStamp": "2026-12-11T13:45:00Z"
+            },
+            {
+              "average": 22878355456.0,
+              "timeStamp": "2026-12-11T13:50:00Z"
+            },
+            {
+              "average": 21774991360.0,
+              "timeStamp": "2026-12-11T13:55:00Z"
+            },
+            {
+              "average": 29376800358.4,
+              "timeStamp": "2026-12-11T14:00:00Z"
+            },
+            {
+              "average": 28339968409.6,
+              "timeStamp": "2026-12-11T14:05:00Z"
+            },
+            {
+              "average": 26241243545.6,
+              "timeStamp": "2026-12-11T14:10:00Z"
+            },
+            {
+              "average": 25904965222.4,
+              "timeStamp": "2026-12-11T14:15:00Z"
+            },
+            {
+              "average": 25778926387.2,
+              "timeStamp": "2026-12-11T14:20:00Z"
+            },
+            {
+              "average": 25484591104.0,
+              "timeStamp": "2026-12-11T14:25:00Z"
+            },
+            {
+              "average": 25539851059.2,
+              "timeStamp": "2026-12-11T14:30:00Z"
+            },
+            {
+              "average": 25537753907.2,
+              "timeStamp": "2026-12-11T14:35:00Z"
+            },
+            {
+              "average": 24757508505.6,
+              "timeStamp": "2026-12-11T14:40:00Z"
+            },
+            {
+              "average": 23571988480.0,
+              "timeStamp": "2026-12-11T14:45:00Z"
+            },
+            {
+              "average": 23360831488.0,
+              "timeStamp": "2026-12-11T14:50:00Z"
+            },
+            {
+              "average": 23402818218.666668,
+              "timeStamp": "2026-12-11T14:55:00Z"
+            },
+            {
+              "average": 23316555366.4,
+              "timeStamp": "2026-12-11T15:00:00Z"
+            },
+            {
+              "average": 23299044147.2,
+              "timeStamp": "2026-12-11T15:05:00Z"
+            },
+            {
+              "average": 22456618188.8,
+              "timeStamp": "2026-12-11T15:10:00Z"
+            },
+            {
+              "average": 22163646054.4,
+              "timeStamp": "2026-12-11T15:15:00Z"
+            },
+            {
+              "average": 22828967526.4,
+              "timeStamp": "2026-12-11T15:20:00Z"
+            },
+            {
+              "average": 22270915379.2,
+              "timeStamp": "2026-12-11T15:25:00Z"
+            },
+            {
+              "average": 22284861440.0,
+              "timeStamp": "2026-12-11T15:30:00Z"
+            },
+            {
+              "average": 22237675520.0,
+              "timeStamp": "2026-12-11T15:35:00Z"
+            },
+            {
+              "average": 22194893619.2,
+              "timeStamp": "2026-12-11T15:40:00Z"
+            },
+            {
+              "average": 22530857369.6,
+              "timeStamp": "2026-12-11T15:45:00Z"
+            },
+            {
+              "average": 21587977830.4,
+              "timeStamp": "2026-12-11T15:50:00Z"
+            },
+            {
+              "average": 21236180582.4,
+              "timeStamp": "2026-12-11T15:55:00Z"
+            },
+            {
+              "average": 20885641625.6,
+              "timeStamp": "2026-12-11T16:00:00Z"
+            },
+            {
+              "average": 20798924390.4,
+              "timeStamp": "2026-12-11T16:05:00Z"
+            },
+            {
+              "average": 20547580723.2,
+              "timeStamp": "2026-12-11T16:10:00Z"
+            },
+            {
+              "average": 20265199206.4,
+              "timeStamp": "2026-12-11T16:15:00Z"
+            },
+            {
+              "average": 21833344614.4,
+              "timeStamp": "2026-12-11T16:20:00Z"
+            },
+            {
+              "average": 22401777664.0,
+              "timeStamp": "2026-12-11T16:25:00Z"
+            },
+            {
+              "average": 22280247705.6,
+              "timeStamp": "2026-12-11T16:30:00Z"
+            },
+            {
+              "average": 22207686246.4,
+              "timeStamp": "2026-12-11T16:35:00Z"
+            },
+            {
+              "average": 22173188096.0,
+              "timeStamp": "2026-12-11T16:40:00Z"
+            },
+            {
+              "average": 22322505318.4,
+              "timeStamp": "2026-12-11T16:45:00Z"
+            },
+            {
+              "average": 21754596556.8,
+              "timeStamp": "2026-12-11T16:50:00Z"
+            },
+            {
+              "average": 21252748083.2,
+              "timeStamp": "2026-12-11T16:55:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:05:00Z"
+            }
+          ],
+          "metadatavalues": []
+        }
+      ],
+      "type": "Microsoft.Insights/metrics",
+      "unit": "Bytes"
+    },
+    {
+      "displayDescription": "Average time to complete each IO during monitoring period for OS Disk. Values are in milliseconds.",
+      "errorCode": "Success",
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService/providers/Microsoft.Insights/metrics/OS Disk Latency",
+      "name": {
+        "localizedValue": "OS Disk Latency",
+        "value": "OS Disk Latency"
+      },
+      "resourceGroup": "Máquinas_Virtuales",
+      "timeseries": [
+        {
+          "data": [
+            {
+              "timeStamp": "2026-12-11T13:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T13:05:00Z"
+            },
+            {
+              "average": 1.52337,
+              "timeStamp": "2026-12-11T13:10:00Z"
+            },
+            {
+              "average": 4.98707,
+              "timeStamp": "2026-12-11T13:15:00Z"
+            },
+            {
+              "average": 1.5597379999999998,
+              "timeStamp": "2026-12-11T13:20:00Z"
+            },
+            {
+              "average": 4.683402,
+              "timeStamp": "2026-12-11T13:25:00Z"
+            },
+            {
+              "average": 0.64269,
+              "timeStamp": "2026-12-11T13:30:00Z"
+            },
+            {
+              "average": 10.022468,
+              "timeStamp": "2026-12-11T13:35:00Z"
+            },
+            {
+              "average": 2.03273,
+              "timeStamp": "2026-12-11T13:40:00Z"
+            },
+            {
+              "average": 1.475806,
+              "timeStamp": "2026-12-11T13:45:00Z"
+            },
+            {
+              "average": 2.0001349999999998,
+              "timeStamp": "2026-12-11T13:50:00Z"
+            },
+            {
+              "average": 2.76873,
+              "timeStamp": "2026-12-11T13:55:00Z"
+            },
+            {
+              "average": 0.70973,
+              "timeStamp": "2026-12-11T14:00:00Z"
+            },
+            {
+              "average": 0.337824,
+              "timeStamp": "2026-12-11T14:05:00Z"
+            },
+            {
+              "average": 3.048696,
+              "timeStamp": "2026-12-11T14:10:00Z"
+            },
+            {
+              "average": 0.46984000000000004,
+              "timeStamp": "2026-12-11T14:15:00Z"
+            },
+            {
+              "average": 0.723685,
+              "timeStamp": "2026-12-11T14:20:00Z"
+            },
+            {
+              "average": 0.6246466666666667,
+              "timeStamp": "2026-12-11T14:25:00Z"
+            },
+            {
+              "average": 1.2475375,
+              "timeStamp": "2026-12-11T14:30:00Z"
+            },
+            {
+              "average": 1.11367,
+              "timeStamp": "2026-12-11T14:35:00Z"
+            },
+            {
+              "average": 0.4622283333333333,
+              "timeStamp": "2026-12-11T14:40:00Z"
+            },
+            {
+              "average": 0.282475,
+              "timeStamp": "2026-12-11T14:45:00Z"
+            },
+            {
+              "average": 0.9307466666666667,
+              "timeStamp": "2026-12-11T14:50:00Z"
+            },
+            {
+              "average": 0.795812,
+              "timeStamp": "2026-12-11T14:55:00Z"
+            },
+            {
+              "average": 1.3466179999999999,
+              "timeStamp": "2026-12-11T15:00:00Z"
+            },
+            {
+              "average": 0.989495,
+              "timeStamp": "2026-12-11T15:05:00Z"
+            },
+            {
+              "average": 1.562904,
+              "timeStamp": "2026-12-11T15:10:00Z"
+            },
+            {
+              "average": 0.966774,
+              "timeStamp": "2026-12-11T15:15:00Z"
+            },
+            {
+              "average": 0.7131566666666668,
+              "timeStamp": "2026-12-11T15:20:00Z"
+            },
+            {
+              "average": 0.31770200000000004,
+              "timeStamp": "2026-12-11T15:25:00Z"
+            },
+            {
+              "average": 0.5494559999999999,
+              "timeStamp": "2026-12-11T15:30:00Z"
+            },
+            {
+              "average": 16.61353,
+              "timeStamp": "2026-12-11T15:35:00Z"
+            },
+            {
+              "average": 0.9862819999999999,
+              "timeStamp": "2026-12-11T15:40:00Z"
+            },
+            {
+              "average": 0.4943475,
+              "timeStamp": "2026-12-11T15:45:00Z"
+            },
+            {
+              "average": 0.52098,
+              "timeStamp": "2026-12-11T15:50:00Z"
+            },
+            {
+              "average": 0.296806,
+              "timeStamp": "2026-12-11T15:55:00Z"
+            },
+            {
+              "average": 0.84907,
+              "timeStamp": "2026-12-11T16:00:00Z"
+            },
+            {
+              "average": 0.563992,
+              "timeStamp": "2026-12-11T16:05:00Z"
+            },
+            {
+              "average": 1.165824,
+              "timeStamp": "2026-12-11T16:10:00Z"
+            },
+            {
+              "average": 0.998358,
+              "timeStamp": "2026-12-11T16:15:00Z"
+            },
+            {
+              "average": 0.8872766666666667,
+              "timeStamp": "2026-12-11T16:20:00Z"
+            },
+            {
+              "average": 1.471268,
+              "timeStamp": "2026-12-11T16:25:00Z"
+            },
+            {
+              "average": 0.5470275,
+              "timeStamp": "2026-12-11T16:30:00Z"
+            },
+            {
+              "average": 0.43237800000000004,
+              "timeStamp": "2026-12-11T16:35:00Z"
+            },
+            {
+              "average": 0.436065,
+              "timeStamp": "2026-12-11T16:40:00Z"
+            },
+            {
+              "average": 1.27438,
+              "timeStamp": "2026-12-11T16:45:00Z"
+            },
+            {
+              "average": 1.04572,
+              "timeStamp": "2026-12-11T16:50:00Z"
+            },
+            {
+              "average": 1.50347,
+              "timeStamp": "2026-12-11T16:55:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:05:00Z"
+            }
+          ],
+          "metadatavalues": []
+        }
+      ],
+      "type": "Microsoft.Insights/metrics",
+      "unit": "MilliSeconds"
+    },
+    {
+      "displayDescription": "Percentage of operating system disk I/Os consumed per minute. Only available on VM series that support premium storage.",
+      "errorCode": "Success",
+      "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService/providers/Microsoft.Insights/metrics/OS Disk IOPS Consumed Percentage",
+      "name": {
+        "localizedValue": "OS Disk IOPS Consumed Percentage",
+        "value": "OS Disk IOPS Consumed Percentage"
+      },
+      "resourceGroup": "Máquinas_Virtuales",
+      "timeseries": [
+        {
+          "data": [
+            {
+              "timeStamp": "2026-12-11T13:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T13:05:00Z"
+            },
+            {
+              "average": 0.0,
+              "timeStamp": "2026-12-11T13:10:00Z"
+            },
+            {
+              "average": 30.6,
+              "timeStamp": "2026-12-11T13:15:00Z"
+            },
+            {
+              "average": 5.2,
+              "timeStamp": "2026-12-11T13:20:00Z"
+            },
+            {
+              "average": 6.8,
+              "timeStamp": "2026-12-11T13:25:00Z"
+            },
+            {
+              "average": 0.2,
+              "timeStamp": "2026-12-11T13:30:00Z"
+            },
+            {
+              "average": 25.8,
+              "timeStamp": "2026-12-11T13:35:00Z"
+            },
+            {
+              "average": 45.4,
+              "timeStamp": "2026-12-11T13:40:00Z"
+            },
+            {
+              "average": 1.8,
+              "timeStamp": "2026-12-11T13:45:00Z"
+            },
+            {
+              "average": 18.4,
+              "timeStamp": "2026-12-11T13:50:00Z"
+            },
+            {
+              "average": 9.4,
+              "timeStamp": "2026-12-11T13:55:00Z"
+            },
+            {
+              "average": 8.6,
+              "timeStamp": "2026-12-11T14:00:00Z"
+            },
+            {
+              "average": 2.8,
+              "timeStamp": "2026-12-11T14:05:00Z"
+            },
+            {
+              "average": 10.4,
+              "timeStamp": "2026-12-11T14:10:00Z"
+            },
+            {
+              "average": 1.4,
+              "timeStamp": "2026-12-11T14:15:00Z"
+            },
+            {
+              "average": 1.0,
+              "timeStamp": "2026-12-11T14:20:00Z"
+            },
+            {
+              "average": 0.6,
+              "timeStamp": "2026-12-11T14:25:00Z"
+            },
+            {
+              "average": 0.8,
+              "timeStamp": "2026-12-11T14:30:00Z"
+            },
+            {
+              "average": 1.4,
+              "timeStamp": "2026-12-11T14:35:00Z"
+            },
+            {
+              "average": 2.2,
+              "timeStamp": "2026-12-11T14:40:00Z"
+            },
+            {
+              "average": 11.2,
+              "timeStamp": "2026-12-11T14:45:00Z"
+            },
+            {
+              "average": 1.4,
+              "timeStamp": "2026-12-11T14:50:00Z"
+            },
+            {
+              "average": 0.6,
+              "timeStamp": "2026-12-11T14:55:00Z"
+            },
+            {
+              "average": 2.8,
+              "timeStamp": "2026-12-11T15:00:00Z"
+            },
+            {
+              "average": 2.0,
+              "timeStamp": "2026-12-11T15:05:00Z"
+            },
+            {
+              "average": 1.8,
+              "timeStamp": "2026-12-11T15:10:00Z"
+            },
+            {
+              "average": 1.6,
+              "timeStamp": "2026-12-11T15:15:00Z"
+            },
+            {
+              "average": 2.8,
+              "timeStamp": "2026-12-11T15:20:00Z"
+            },
+            {
+              "average": 2.4,
+              "timeStamp": "2026-12-11T15:25:00Z"
+            },
+            {
+              "average": 0.4,
+              "timeStamp": "2026-12-11T15:30:00Z"
+            },
+            {
+              "average": 2.0,
+              "timeStamp": "2026-12-11T15:35:00Z"
+            },
+            {
+              "average": 0.6,
+              "timeStamp": "2026-12-11T15:40:00Z"
+            },
+            {
+              "average": 0.2,
+              "timeStamp": "2026-12-11T15:45:00Z"
+            },
+            {
+              "average": 4.2,
+              "timeStamp": "2026-12-11T15:50:00Z"
+            },
+            {
+              "average": 7.8,
+              "timeStamp": "2026-12-11T15:55:00Z"
+            },
+            {
+              "average": 2.2,
+              "timeStamp": "2026-12-11T16:00:00Z"
+            },
+            {
+              "average": 2.6,
+              "timeStamp": "2026-12-11T16:05:00Z"
+            },
+            {
+              "average": 0.4,
+              "timeStamp": "2026-12-11T16:10:00Z"
+            },
+            {
+              "average": 2.6,
+              "timeStamp": "2026-12-11T16:15:00Z"
+            },
+            {
+              "average": 1.2,
+              "timeStamp": "2026-12-11T16:20:00Z"
+            },
+            {
+              "average": 6.8,
+              "timeStamp": "2026-12-11T16:25:00Z"
+            },
+            {
+              "average": 0.2,
+              "timeStamp": "2026-12-11T16:30:00Z"
+            },
+            {
+              "average": 0.0,
+              "timeStamp": "2026-12-11T16:35:00Z"
+            },
+            {
+              "average": 0.0,
+              "timeStamp": "2026-12-11T16:40:00Z"
+            },
+            {
+              "average": 0.3333333333333333,
+              "timeStamp": "2026-12-11T16:45:00Z"
+            },
+            {
+              "average": 0.75,
+              "timeStamp": "2026-12-11T16:50:00Z"
+            },
+            {
+              "average": 1.6666666666666667,
+              "timeStamp": "2026-12-11T16:55:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:00:00Z"
+            },
+            {
+              "timeStamp": "2026-12-11T17:05:00Z"
+            }
+          ],
+          "metadatavalues": []
+        }
+      ],
+      "type": "Microsoft.Insights/metrics",
+      "unit": "Percent"
+    }
+  ]
+}

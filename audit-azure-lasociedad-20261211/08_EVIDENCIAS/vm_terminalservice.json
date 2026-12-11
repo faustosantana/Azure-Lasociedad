@@ -1,0 +1,72 @@
+{
+  "diagnosticsProfile": {
+    "bootDiagnostics": {
+      "enabled": true
+    }
+  },
+  "etag": "\"3790\"",
+  "hardwareProfile": {
+    "vmSize": "Standard_B8ms"
+  },
+  "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+  "location": "eastus2",
+  "name": "TerminalService",
+  "networkProfile": {
+    "networkInterfaces": [
+      {
+        "deleteOption": "Detach",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+        "resourceGroup": "Máquinas_Virtuales"
+      }
+    ]
+  },
+  "osProfile": {
+    "adminUsername": "Administrador",
+    "allowExtensionOperations": true,
+    "computerName": "TerminalService",
+    "requireGuestProvisionSignal": true,
+    "secrets": [],
+    "windowsConfiguration": {
+      "enableAutomaticUpdates": true,
+      "enableVMAgentPlatformUpdates": false,
+      "patchSettings": {
+        "assessmentMode": "ImageDefault",
+        "enableHotpatching": false,
+        "patchMode": "AutomaticByOS"
+      },
+      "provisionVMAgent": true
+    }
+  },
+  "provisioningState": "Succeeded",
+  "resourceGroup": "Máquinas_Virtuales",
+  "securityProfile": {
+    "securityType": "Standard"
+  },
+  "storageProfile": {
+    "dataDisks": [],
+    "diskControllerType": "SCSI",
+    "imageReference": {
+      "exactVersion": "20348.1547.230207",
+      "offer": "WindowsServer",
+      "publisher": "MicrosoftWindowsServer",
+      "sku": "2022-datacenter-azure-edition",
+      "version": "latest"
+    },
+    "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "deleteOption": "Delete",
+      "diskSizeGB": 512,
+      "managedDisk": {
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+        "resourceGroup": "MÁQUINAS_VIRTUALES",
+        "storageAccountType": "StandardSSD_LRS"
+      },
+      "name": "TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "osType": "Windows"
+    }
+  },
+  "timeCreated": "2023-03-09T18:02:39.1070341+00:00",
+  "type": "Microsoft.Compute/virtualMachines",
+  "vmId": "aba7b365-7417-4a80-92e5-95f719f8a9a3"
+}

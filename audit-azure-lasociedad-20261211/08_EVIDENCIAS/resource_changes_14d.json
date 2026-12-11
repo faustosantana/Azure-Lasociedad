@@ -1,0 +1,507 @@
+{
+  "count": 100,
+  "data": [
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-11T13:57:49.413Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-11T13:56:25.156Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-11T13:13:32.218Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-11T13:12:47.654Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-11T13:12:11.443Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-11T13:12:02.451Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-11T13:11:46.031Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-11T13:11:38.716Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-11T13:11:38.03Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-11T13:11:35.022Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-11T13:11:34.871Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-11T13:11:28.714Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-11T13:11:28.305Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-11T13:11:26.898Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-11T00:01:40.097Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-11T00:01:38.192Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-11T00:01:38.151Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-11T00:01:36.985Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-11T00:01:01.876Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-11T00:00:54.317Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-11T00:00:28.904Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-11T00:00:28.895Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-10T14:50:02.919Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-10T14:49:31.231Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-10T14:48:42.42Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-10T14:48:35.573Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-10T14:48:34.038Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-10T14:48:31.31Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-10T14:48:30.372Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-10T14:48:30.294Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-10T14:48:17.051Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-10T14:48:14.035Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-10T14:48:12.28Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-10T14:48:10.932Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-10T00:01:35.522Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-10T00:01:34.352Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-10T00:01:32.175Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-10T00:01:30.714Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-10T00:00:48.252Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-10T00:00:38.172Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-10T00:00:25.735Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-10T00:00:25.728Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-09T12:07:00Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-09T12:05:59.4Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-09T12:05:53.318Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-09T12:05:49.784Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-09T12:05:48.543Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-09T12:05:45.426Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-09T12:05:15.57Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-09T12:04:04.743Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-09T12:03:58.759Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-09T12:03:54.806Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-09T12:03:52.826Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-09T12:03:49.433Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-09T00:03:07.824Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-09T00:03:07.058Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-09T00:03:06.637Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-09T00:03:04.317Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-09T00:02:22.455Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-09T00:02:15.752Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-09T00:01:55.236Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-09T00:01:55.236Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-08T12:05:20.793Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-08T12:04:00.4Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-08T12:03:57.277Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-08T12:03:51.006Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-08T12:03:49.254Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-08T12:03:46.667Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-08T12:03:33.579Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-08T12:02:22.768Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-08T12:02:12.594Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-08T12:02:10.986Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-08T12:02:08.002Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-08T12:01:54.156Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-08T00:01:21.154Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-08T00:01:19.524Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-08T00:01:19.429Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-08T00:01:18.273Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-08T00:00:41.097Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-08T00:00:26.829Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-08T00:00:11.371Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-08T00:00:11.371Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-07T12:06:00.656Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-07T12:04:39.904Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-07T12:04:30.153Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292",
+      "ts": "2026-12-07T12:04:26.67Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-07T12:04:25.531Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-07T12:04:23.571Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-07T12:03:58.322Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-07T12:02:58.56Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-07T12:02:42.937Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911",
+      "ts": "2026-12-07T12:02:21.659Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-07T12:02:17.238Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-07T12:02:00.722Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/TerminalService",
+      "ts": "2026-12-05T00:03:15.802Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/TerminalService_OsDisk_1_32c77ee70ab34eadb0e21b5afcae58f0",
+      "ts": "2026-12-05T00:03:14.786Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Compute/virtualMachines/SQLServer",
+      "ts": "2026-12-05T00:03:14.693Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/disks/SQLServer_OsDisk_1_81c7560c98dd4833bebc7846b29a0935",
+      "ts": "2026-12-05T00:03:13.478Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/TERMINALSERVICE",
+      "ts": "2026-12-05T00:02:29.871Z"
+    },
+    {
+      "change": "Update",
+      "target": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/MÁQUINAS_VIRTUALES/providers/Microsoft.Compute/virtualMachines/SQLSERVER",
+      "ts": "2026-12-05T00:02:25.703Z"
+    }
+  ],
+  "skip_token": "ew0KICAiJGlkIjogIjEiLA0KICAiTWF4Um93cyI6IDEwMCwNCiAgIlJvd3NUb1NraXAiOiAxMDAsDQogICJLdXN0b0NsdXN0ZXJVcmwiOiAiaHR0cHM6Ly9jaGFuZ2UtZXVzLW9uZS1zZi5hcmcuY29yZS53aW5kb3dzLm5ldCINCn0=",
+  "total_records": 203
+}

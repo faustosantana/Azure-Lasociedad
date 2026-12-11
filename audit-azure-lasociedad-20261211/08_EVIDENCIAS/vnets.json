@@ -1,0 +1,140 @@
+[
+  {
+    "addressSpace": {
+      "addressPrefixes": [
+        "10.0.0.0/16"
+      ]
+    },
+    "enableDdosProtection": false,
+    "etag": "W/\"bac62b2d-f4af-45a2-ad21-1c8bb28b8f10\"",
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/QA2012SQL2014-vnet",
+    "location": "eastus2",
+    "name": "QA2012SQL2014-vnet",
+    "privateEndpointVNetPolicies": "Disabled",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "313ab69a-982a-4359-969a-ef2b6ffc1e00",
+    "subnets": [
+      {
+        "addressPrefix": "10.0.0.0/24",
+        "delegations": [],
+        "etag": "W/\"bac62b2d-f4af-45a2-ad21-1c8bb28b8f10\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/QA2012SQL2014-vnet/subnets/default",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/qa2012sql2014309/ipConfigurations/ipconfig1",
+            "resourceGroup": "Máquinas_Virtuales"
+          }
+        ],
+        "name": "default",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "Máquinas_Virtuales",
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.0.1.0/24",
+        "delegations": [],
+        "etag": "W/\"bac62b2d-f4af-45a2-ad21-1c8bb28b8f10\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/QA2012SQL2014-vnet/subnets/GatewaySubnet",
+        "name": "GatewaySubnet",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "Máquinas_Virtuales",
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      }
+    ],
+    "type": "Microsoft.Network/virtualNetworks",
+    "virtualNetworkPeerings": []
+  },
+  {
+    "addressSpace": {
+      "addressPrefixes": [
+        "10.0.0.0/16"
+      ]
+    },
+    "enableDdosProtection": false,
+    "etag": "W/\"05da3ff9-4ee0-429d-9351-ddb25229c4a2\"",
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet",
+    "location": "eastus2",
+    "name": "TerminalService-vnet",
+    "privateEndpointVNetPolicies": "Disabled",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "resourceGuid": "c2258bf1-2d8f-40c3-a3d2-2a0ec368a2bd",
+    "subnets": [
+      {
+        "addressPrefix": "10.0.0.0/24",
+        "delegations": [],
+        "etag": "W/\"05da3ff9-4ee0-429d-9351-ddb25229c4a2\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet/subnets/default",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/terminalservice292/ipConfigurations/ipconfig1",
+            "resourceGroup": "Máquinas_Virtuales"
+          },
+          {
+            "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/networkInterfaces/sqlserver911/ipConfigurations/ipconfig1",
+            "resourceGroup": "Máquinas_Virtuales"
+          }
+        ],
+        "name": "default",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "Máquinas_Virtuales",
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.0.1.0/24",
+        "delegations": [
+          {
+            "actions": [
+              "Microsoft.Network/virtualNetworks/read",
+              "Microsoft.Network/virtualNetworks/subnets/*"
+            ],
+            "etag": "W/\"05da3ff9-4ee0-429d-9351-ddb25229c4a2\"",
+            "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet/subnets/GatewaySubnet/delegations/_e41f87a2_VPN",
+            "name": "_e41f87a2_VPN",
+            "provisioningState": "Succeeded",
+            "resourceGroup": "Máquinas_Virtuales",
+            "serviceName": "Microsoft.Network/virtualNetworkGateways",
+            "type": "Microsoft.Network/virtualNetworks/subnets/delegations"
+          }
+        ],
+        "etag": "W/\"05da3ff9-4ee0-429d-9351-ddb25229c4a2\"",
+        "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet/subnets/GatewaySubnet",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworkGateways/LA-SOCIEDAD-VPN/ipConfigurations/default",
+            "resourceGroup": "Máquinas_Virtuales"
+          }
+        ],
+        "name": "GatewaySubnet",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "Máquinas_Virtuales",
+        "serviceAssociationLinks": [
+          {
+            "allowDelete": false,
+            "etag": "W/\"05da3ff9-4ee0-429d-9351-ddb25229c4a2\"",
+            "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworks/TerminalService-vnet/subnets/GatewaySubnet/serviceAssociationLinks/_e41f87a2_VPN",
+            "link": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.Network/virtualNetworkGateways/LA-SOCIEDAD-VPN",
+            "linkedResourceType": "Microsoft.Network/virtualNetworkGateways",
+            "locations": [],
+            "name": "_e41f87a2_VPN",
+            "provisioningState": "Succeeded",
+            "resourceGroup": "Máquinas_Virtuales",
+            "type": "Microsoft.Network/virtualNetworks/subnets/serviceAssociationLinks"
+          }
+        ],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      }
+    ],
+    "type": "Microsoft.Network/virtualNetworks",
+    "virtualNetworkPeerings": []
+  }
+]

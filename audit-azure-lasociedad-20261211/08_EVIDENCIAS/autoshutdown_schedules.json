@@ -1,0 +1,38 @@
+[
+  {
+    "changedTime": "2023-08-05T16:36:03.132247+00:00",
+    "createdTime": "2023-08-05T16:26:02.166343+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.DevTestLab/schedules/shutdown-computevm-TerminalService",
+    "identity": null,
+    "kind": null,
+    "location": "eastus2",
+    "managedBy": null,
+    "name": "shutdown-computevm-TerminalService",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "sku": null,
+    "tags": null,
+    "type": "Microsoft.DevTestLab/schedules"
+  },
+  {
+    "changedTime": "2023-08-05T16:35:13.889400+00:00",
+    "createdTime": "2023-08-05T16:25:13.216352+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/409a6509-efc2-4f61-a2d3-b0ed7a212412/resourceGroups/Máquinas_Virtuales/providers/Microsoft.DevTestLab/schedules/shutdown-computevm-SQLServer",
+    "identity": null,
+    "kind": null,
+    "location": "eastus2",
+    "managedBy": null,
+    "name": "shutdown-computevm-SQLServer",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "Máquinas_Virtuales",
+    "sku": null,
+    "tags": null,
+    "type": "Microsoft.DevTestLab/schedules"
+  }
+]

